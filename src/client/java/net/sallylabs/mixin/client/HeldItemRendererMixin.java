@@ -37,16 +37,13 @@ public class HeldItemRendererMixin {
         return poseStack;
     }
 
-    // Scale the arm around its on-screen position, right after vanilla moves it there. Scaling any
-    // earlier is around the camera, which only pulls the arm closer (in front of held maps) without
-    // making it look smaller. The caller pushes and pops the pose around this method.
+    // Scale after vanilla positions the arm, before the translations that place the hand model.
     @Inject(
-            method = "renderPlayerArm",
+            method = "submitPlayerArm",
             at = @At(
                     value = "INVOKE",
                     target = "Lcom/mojang/blaze3d/vertex/PoseStack;translate(FFF)V",
-                    ordinal = 0,
-                    shift = At.Shift.AFTER
+                    ordinal = 0
             )
     )
     private void smallhands$transformArm(CallbackInfo ci, @Local(argsOnly = true) PoseStack poseStack) {
