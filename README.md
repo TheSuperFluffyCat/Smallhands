@@ -1,4 +1,4 @@
-# Smallhands 26.3
+# Smallhands 26.4
 
 A simple mod that makes item hands smaller.
 
@@ -17,7 +17,7 @@ Requires Java 25 for Gradle and Minecraft.
 
 The mod jar is written to `build/libs/smallhands-<version>.jar`. Run `./gradlew runClient` to start a test client with Mod Menu installed.
 
-Each Minecraft version has its own branch (e.g. `26.3`, `26.2`, `26.1.2`). Versions are set in `gradle.properties`.
+Each Minecraft version has its own branch (e.g. `26.4`, `26.2`, `26.1.2`). Versions are set in `gradle.properties`.
 
 ## Testing
 
